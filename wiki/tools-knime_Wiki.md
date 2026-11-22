@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-tools-knime Component Wiki
+# SigmaOS-tools-knime Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-tools-knime provides KNIME-style workflow pipeline engine with normalization and filter nodes for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-tools-knime provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-tools-knime Abstraction
-- Fail-Fast on SigmaOS-tools-knime Initialization Errors
-- Deterministic SigmaOS-tools-knime Setup
-- Clear Abstraction Over SigmaOS-tools-knime APIs
-- Composition over Inheritance for SigmaOS-tools-knime extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-tools-knime Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-tools-knime Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-tools-knime Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-tools-knime APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-tools-knime extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-tools-knime follows a SigmaOS-tools-knime pattern:
+SigmaOS-tools-knime follows a SigmaOS-tools-knime pattern:
 - **SigmaOS-tools-knime Core**: Provides SigmaOS-tools-knime support, SigmaOS-tools-knime management, and SigmaOS-tools-knime tracking
 - **Management**: Supports SigmaOS-tools-knime management, SigmaOS-tools-knime configuration, and SigmaOS-tools-knime lifecycle
 - **Tracking**: Supports SigmaOS-tools-knime status, SigmaOS-tools-knime tracking, and SigmaOS-tools-knime lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-tools-knime follows a SigmaOS-tools-knime pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-tools-knime by given configuration
--  - Register a SigmaOS-tools-knime by given name
--  - Get SigmaOS-tools-knime status and SigmaOS-tools-knime availability
--  - Track SigmaOS-tools-knime management and SigmaOS-tools-knime tracking
+- Manage a SigmaOS-tools-knime by given configuration
+- Register a SigmaOS-tools-knime by given name
+- Get SigmaOS-tools-knime status and SigmaOS-tools-knime availability
+- Track SigmaOS-tools-knime management and SigmaOS-tools-knime tracking
 - Error types for SigmaOS-tools-knime failure scenarios or unsupported SigmaOS-tools-knime types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-tools-knime init, SigmaOS-tools-knime management)
 3. **Assert**: Verify the expected SigmaOS-tools-knime results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-tools-knime initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-tools-knime failure scenarios
 - Unit tests provided for SigmaOS-tools-knime management and configuration
