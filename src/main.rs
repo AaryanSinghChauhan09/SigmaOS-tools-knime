@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-knime — node pipeline execution CLI.
 //!
 //! Commands:

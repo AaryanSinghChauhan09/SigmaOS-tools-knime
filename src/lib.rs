@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 #![allow(non_snake_case)]
 //! KNIME Workflow Analytical Pipeline Engine for SigmaOS
 
