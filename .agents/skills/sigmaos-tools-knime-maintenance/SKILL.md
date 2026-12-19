@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-knime-maintenance
-description: Maintain SigmaOS-tools-knime (system): KNIME-style workflow pipeline engine with normalization and filter nodes
+description: "Maintain SigmaOS-tools-knime (system): KNIME-style workflow pipeline engine with normalization and filter nodes"
 ---
 
 # SigmaOS-tools-knime Maintenance & Parity Skill
