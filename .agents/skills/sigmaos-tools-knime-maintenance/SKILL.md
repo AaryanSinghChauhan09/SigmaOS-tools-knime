@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-tools-knime` code, tests, manifests, 
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "data-pipeline", "workflow-engine", "knime-compatible" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** cargo test --offline unit tests pass
+- **Next Milestone:** Node GUI editor, serialization, and dynamic loading
+- **CI Workflows:** ci.yml, component-ci.yml
+- **Git State:** `main` @ 4f2ea7d; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
