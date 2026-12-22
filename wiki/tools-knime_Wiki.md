@@ -4,7 +4,7 @@ KNIME-style workflow pipeline engine with normalization and filter nodes
 
 ## Component contract
 
-- **Provides:** data-pipeline, workflow-engine, knime-compatible
+- **Provides:** `data-pipeline`, `workflow-engine`, `knime-compatible`
 - **Maturity:** Implemented
 - **Language:** rust
 
